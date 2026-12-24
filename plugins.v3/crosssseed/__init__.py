@@ -546,7 +546,7 @@ class CrosssSeed(_PluginBase):
 
         # 启动定时任务 & 立即运行一次
         if self.get_state() or self._onlyonce:
-            self.cross_helper = CrosssSeedHelper()
+            self.cross_helper = CrossSeedHelper()
             self._scheduler = BackgroundScheduler(timezone=settings.TZ)
 
             if self._onlyonce:
