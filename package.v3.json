@@ -29,13 +29,13 @@
     "name": "青蛙辅种自用",
     "description": "青蛙辅种自用",
     "labels": "辅种",
-    "version": "3.0.10.1",
+    "version": "3.0.10.2",
     "icon": "qingwa.png",
-    "author": "formqi",
+    "author": "Tante2000",
     "level": 1,
     "system_version": ">=3.3.5,<4",
     "history": {
-      "3.0.10.1": "青蛙辅种自用"
+      "3.0.10.2": "青蛙辅种自用"
     },
     "plugin_readme": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/plugins.v3/episodefill/README.md",
     "release": true

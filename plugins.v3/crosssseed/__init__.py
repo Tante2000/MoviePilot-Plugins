@@ -367,13 +367,13 @@ class CrosssSeed(_PluginBase):
     # 插件图标
     plugin_icon = "qingwa.png"
     # 插件版本
-    plugin_version = "3.0.10.1"
+    plugin_version = "3.0.10.2"
     # 插件作者
     plugin_author = "233@qingwa"
     # 作者主页
     author_url = "https://qingwapt.com/"
     # 插件配置项ID前缀
-    plugin_config_prefix = "cross_seed_"
+    plugin_config_prefix = "crosss_seed_"
     # 加载顺序
     plugin_order = 17
     # 可使用的用户级别
