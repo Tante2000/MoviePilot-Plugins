@@ -24,5 +24,20 @@
     "history": {
       "v3.0": "改为自用版，playwright迁移到cloakbrowser，需要v2.12.0以上版本支持"
     }
+  },
+    "CrosssSeed": {
+    "name": "青蛙辅种自用",
+    "description": "青蛙辅种自用",
+    "labels": "辅种",
+    "version": "3.0.10.1",
+    "icon": "qingwa.png",
+    "author": "formqi",
+    "level": 1,
+    "system_version": ">=3.3.5,<4",
+    "history": {
+      "3.0.10.1": "青蛙辅种自用"
+    },
+    "plugin_readme": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/plugins.v3/episodefill/README.md",
+    "release": true
   }
 }
